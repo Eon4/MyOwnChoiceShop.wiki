@@ -25,9 +25,7 @@ I opgavens anden del skal I sætte en frontend løsning op til designet - som ka
 * en post til API'et
 
 ### Diagram
-![myownshop](https://drawsql.app/teams/1team-3/diagrams/myownchoiceshop)
-
-
+![](file:///C:/Users/corne/OneDrive/Desktop/drawSQL-myownchoiceshop.png)
 
 ### Link: https://drawsql.app/teams/1team-3/diagrams/myownchoiceshop
 
